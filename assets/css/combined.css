@@ -1,0 +1,301 @@
+/*
+  Combined CSS bundle generated from:
+  - assets/css/main.min.css
+  - assets/css/main.css
+  - assets/css/center.css
+  - assets/css/logo-size.css
+
+  Order: main.min (base) -> main (overrides) -> center (site-specific overrides) -> logo-size (final tweak)
+  Keep this file loaded once from index.html. If you want to edit behavior later, edit the source files
+  and re-generate this bundle (or edit this file directly).
+*/
+
+/* ----- start: main.min.css ----- */
+:root {
+  --brand-yellow: #d97706;
+}
+
+/* 1. Structure de base & Grille */
+.center-column {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* 2. Éléments de Marque (Logo & Couleurs) */
+.brand, .brand-footer { 
+  font-weight: 700; 
+  color: var(--brand-yellow); 
+}
+
+.logo-circle {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  border: 2px solid rgba(217, 119, 6, 0.18);
+  box-shadow: 0 10px 30px rgba(217, 119, 6, 0.08);
+}
+
+/* 3. Section Hero & Titres */
+.hero {
+  min-height: 72vh;
+  display: flex;
+  align-items: center;
+  padding: 2.5rem 0;
+}
+
+
+/* About paragraph — match the reference image exactly */
+.about-lead{
+    max-width:900px;
+    margin-left:auto;
+    margin-right:auto;
+    text-align:center;
+    font-size:1.125rem; /* ~18px */
+    line-height:2;      /* generous spacing as in image */
+    color:#6b7280;      /* muted gray similar to screenshot */
+    font-weight:400;
+    letter-spacing:0;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    padding-top:.25rem;
+    padding-bottom:.25rem;
+}
+
+/* Slightly larger text on very wide screens to keep the visual balance */
+@media (min-width:1200px){
+    .about-lead{ font-size:1.25rem; /* ~20px */ }
+}
+  
+
+/* Regroupement des polices Serif */
+.hero h1, .creations-heading, .services h2, .testimonials h2, #contact-heading {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.hero h1 {
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #1a1a1a;
+  margin-bottom: 2rem !important;
+}
+
+/* 4. Composants (Cartes & Formulaire) */
+.contact-form {
+  max-width: 620px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 1.25rem;
+  border-radius: .5rem;
+  box-shadow: 0 8px 28px rgba(18, 24, 32, 0.06);
+}
+
+.btn-warning {
+  background-color: var(--brand-yellow);
+  border-color: var(--brand-yellow);
+}
+/* ----- end: main.min.css ----- */
+
+
+/* ----- start: main.css ----- */
+:root{ --brand-yellow: #d97706; }
+.center-column{ max-width:720px; width:100%; margin-left:auto; margin-right:auto; }
+.brand{ font-weight:700; color:var(--brand-yellow); }
+.hero { 
+    min-height: 85vh; /* Plus grand pour l'élégance */
+    padding: 5rem 0;  /* Plus d'espace en haut et en bas */
+    display: flex; 
+    align-items: center; 
+}
+.logo-circle{ width:88px; height:88px; border-radius:50%; background:transparent; color:#111827; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:1.25rem; border:2px solid rgba(217,119,6,0.18); }
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 60px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #1a1a1a; /* Ou une couleur dorée pour le côté luxe */
+  margin-bottom: 2rem !important; /* Espace visible sous le titre */
+}
+
+.mouse-icon {
+  width: 25px;
+  height: 45px;
+  border: 2px solid #d97706; /* Couleur brand-yellow */
+  border-radius: 20px;
+  position: relative;
+}
+
+.mouse-scroll {
+    width: 28px;
+    height: 48px;
+    border: 2px solid #d97706;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    padding-top: 8px;
+    animation: floating-mouse 2s infinite ease-in-out; 
+}
+
+@keyframes floating-mouse {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(10px); }
+    100% { transform: translateY(0); }
+}
+
+.mouse-icon::before {
+  content: '';
+  width: 4px;
+  height: 8px;
+  background: #d97706;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 8px;
+  border-radius: 2px;
+  animation: scroll 1.5s infinite;
+}
+
+@keyframes scroll {
+  0% { top: 8px; opacity: 1; }
+  100% { top: 25px; opacity: 0; }
+}
+
+.hero p {
+    margin-bottom: 3rem !important;
+    font-size: 1.15rem;
+    color: #6c757d;
+}
+.logo-circle{ position:relative; }
+.logo-img{ width:64px; height:64px; object-fit:contain; display:block; border-radius:50%; }
+.logo-circle{ box-shadow: 0 10px 30px rgba(217,119,6,0.08); }
+
+.custom-logo {
+  width: 260px;
+  filter: drop-shadow(0 0 10px rgba(255, 193, 7, 0.5));
+}
+
+@media (min-width: 992px) {
+  .custom-logo {
+    width: 360px;
+  }
+}
+.logo-fallback{ display:none; width:88px; height:88px; align-items:center; justify-content:center; }
+.logo-text-fallback .logo-fallback{ display:flex; font-weight:700; font-size:1.25rem; color:#111827; }
+.creations-heading, .services h2, .testimonials h2, #contact-heading{ font-family: Georgia, 'Times New Roman', serif; }
+.meta-muted{ color:#6b7280; }
+.card-body{ font-size:.95rem; }
+.btn-warning{ background:var(--brand-yellow); border-color:var(--brand-yellow); }
+.p, .lead, .card-body, .testimonial-text, .meta-muted, .footer-tag, .brand-footer, .card p { text-align: center; }
+.text-center { text-align: center !important; }
+.testimonial-card{ border-radius:.5rem; }
+.contact-form{ width:100%; max-width:620px; background:#fff; padding:1.25rem; border-radius:.5rem; box-shadow:0 8px 28px rgba(18,24,32,0.06); }
+.brand-footer{ font-weight:700; color:var(--brand-yellow); }
+.footer-tag{ color:#6b7280; }
+
+/* ----- end: main.css ----- */
+
+
+/* ----- start: center.css ----- */
+/* Centering helper stylesheet - loads after main.css/min.css so it wins */
+
+p, .lead, .card-body, .testimonial-text, .meta-muted, .footer-tag, .brand-footer, .card p {
+    text-align: center;
+}
+
+/* keep Bootstrap utility centers intact */
+.text-center { text-align: center !important; }
+
+/* ensure buttons remain centered */
+.btn { text-align: center; }
+
+/* Use Playfair Display for hero heading and the paragraph directly below the logo */
+.hero h1, .hero p {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Hero H1: responsive size with a clear maximum and a max-width to control line length */
+.hero h1.serif-font {
+    font-weight: 700;
+    /* reduced to 3/4 of the original clamp values (36px, 6.5vw, 110px) */
+    font-size: clamp(27px, 4.875vw, 82.5px);
+    line-height: 1.02; /* tight for display heading */
+    max-width: 920px; /* maximum measure for comfortable reading */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Slightly reduce weight/size for the subtitle so it pairs with the display heading */
+.hero p {
+    font-weight: 400;
+    font-size: 1.15rem;
+    color: #6c757d; /* keep muted tone */
+}
+
+/* ----- end: center.css ----- */
+
+
+/* ----- start: logo-size.css ----- */
+.custom-logo{width:260px;transition:width .22s ease}
+@media (min-width:992px){.custom-logo{width:360px}}
+
+/* ----- end: logo-size.css ----- */
+
+/* ----- creations overlay styles ----- */
+/* Card image fit + overlay style for creations */
+.custom-card-img {
+  width: 100%;
+  height: 420px;            /* default desktop height */
+  object-fit: cover;
+  display: block;
+}
+
+/* ensure cards mask rounded corners and overlay sits above image */
+.card.overflow-hidden { overflow: hidden; border-radius: .5rem; }
+
+/* dark gradient at the bottom so white text reads clearly */
+.card-img-overlay {
+  /* hidden by default; revealed on hover */
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity .28s ease, transform .28s ease;
+  background: linear-gradient(180deg, rgba(255,255,255,0) 40%, rgba(0,0,0,0.62) 100%);
+}
+
+/* reveal overlay on card hover (desktop) */
+.card:hover .card-img-overlay,
+.card:focus-within .card-img-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* clickable card links */
+.card-link{display:block;color:inherit;text-decoration:none}
+.card-link:focus,.card-link:focus-visible{outline:2px solid rgba(217,119,6,0.25);outline-offset:4px}
+
+/* title style */
+.card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #fff;
+  text-shadow: 0 6px 18px rgba(0,0,0,0.45);
+  pointer-events: none;
+}
+
+/* responsive heights */
+@media (max-width: 767px) {
+  .custom-card-img { height: 260px; }
+}
+@media (min-width: 1200px) {
+  .custom-card-img { height: 520px; }
+}
+
+/* hide card body text (we use overlay titles) */
+.card .card-body { display: none; }
+
+/* ----- end creations overlay styles ----- */

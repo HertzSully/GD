@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="88" viewBox="0 0 88 88" role="img" aria-label="Gleam Designs logo">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#fff" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0.0"/>
+    </radialGradient>
+    <filter id="f" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/>
+      <feOffset in="b" dx="0" dy="2" result="o"/>
+      <feFlood flood-color="#d97706" flood-opacity="0.14" result="c"/>
+      <feComposite in="c" in2="o" operator="in" result="co"/>
+      <feMerge>
+        <feMergeNode in="co"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- soft radial highlight behind text -->
+  <circle cx="44" cy="36" r="28" fill="url(#g)" filter="url(#f)" />
+
+  <!-- central initials -->
+  <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#d97706">GD</text>
+</svg>
