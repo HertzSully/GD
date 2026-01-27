@@ -2,31 +2,16 @@
   "name": "gleam-design-landing",
   "version": "1.0.0",
   "description": "Gleam Design Landing page",
-  "homepage": "https://github.com/DimitriNjila/gleam-design-landing#readme",
+  "homepage": "https://github.com/HertzSully/GD#readme",
   "bugs": {
-    "url": "https://github.com/DimitriNjila/gleam-design-landing/issues"
+    "url": "https://github.com/HertzSully/GD/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DimitriNjila/gleam-design-landing.git"
+    "url": "git+https://github.com/HertzSully/GD.git"
   },
   "license": "ISC",
   "author": "",
   "type": "commonjs",
-  "main": "index.html",
-  "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
-  },
-  "dependencies": {
-    "next": "^16.1.1",
-    "react": "^19.2.3",
-    "react-dom": "^19.2.3"
-  }
-  "scripts": {
-  "dev": "next dev",
-  "build": "next build",
-  "start": "next start"
-}
+  "main": "index.html"
 }
